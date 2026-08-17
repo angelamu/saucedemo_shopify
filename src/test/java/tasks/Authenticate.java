@@ -1,14 +1,17 @@
 package tasks;
 
-import net.serenitybdd.screenplay.Actor;
+
+import net.serenitybdd.screenplay.Performable;
 import net.serenitybdd.screenplay.Task;
-import net.serenitybdd.screenplay.Tasks;
 import net.serenitybdd.screenplay.actions.Click;
 import net.serenitybdd.screenplay.actions.Enter;
+import net.serenitybdd.screenplay.waits.WaitUntil;
 import userinterfaces.LoginPage;
 import userinterfaces.SaucedemoPage;
 
-public class Authenticate implements Task {
+import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.isVisible;
+
+public class Authenticate {
     private final String email;
     private final String password;
 
@@ -16,18 +19,13 @@ public class Authenticate implements Task {
         this.email = email;
         this.password = password;
     }
-
-    public static Authenticate withCredentials(String email, String password) {
-        return Tasks.instrumented(Authenticate.class, email, password);
-    }
-
-    @Override
-    public <T extends Actor> void performAs(T actor) {
-        actor.attemptsTo(
+    public static Performable withCredentials(String email, String password) {
+        return Task.where("{0} autenticate in saucedemo home page with email and password",
                 Click.on(SaucedemoPage.BTN_LOGIN),
                 Enter.theValue(email).into(LoginPage.TXT_EMAIL),
                 Enter.theValue(password).into(LoginPage.TXT_PASSWORD),
-                Click.on(LoginPage.BTN_SIGN_IN)
-        );
+                Click.on(LoginPage.BTN_SIGN_IN),
+                WaitUntil.the(SaucedemoPage.BTN_HOME, isVisible()).forNoMoreThan(10).seconds());
     }
+
 }

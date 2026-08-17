@@ -17,14 +17,5 @@ public class SaucedemoPage extends PageObject {
     public static final Target BTN_HOME = Target.the("enlace de inicio")
             .located(By.linkText("Home"));
 
-    public static final Target FIRST_PRODUCT = Target.the("primer producto de la lista")
-            .located(By.xpath("//div[@class = 'four columns alpha']"));
-
-    public static final Target SECOND_PRODUCT = Target.the("segundo producto de la lista")
-            .located(By.xpath("//div[@class = 'four columns omega']"));
-
-    public static final Target BTN_MY_CART = Target.the("botón del carrito de compras")
-            .located(By.id("minicart"));
-
 
 }

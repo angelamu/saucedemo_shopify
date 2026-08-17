@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="0" failures="1" name="Add products to shopping car" skipped="0" tests="1" time="58.17" timestamp="2026-08-16 07:05:43"><testcase name="add product to shopping car"><failure message="Expected condition failed: waiting for By.xpath: //div[@class = 'four columns alpha'] to be present&#10;(tried for 5 seconds with 100 milliseconds interval)&#10;Build info: version: '4.41.0', revision: '9fc754f'&#10;System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '17.0.8'&#10;Driver info: driver.version: unknown" type="net.thucydides.core.webdriver.exceptions.ElementShouldBePresentException">Expected condition failed: waiting for By.xpath: //div[@class = 'four columns alpha'] to be present
+(tried for 5 seconds with 100 milliseconds interval)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '17.0.8'
+Driver info: driver.version: unknown</failure><system-err>Expected condition failed: waiting for By.xpath: //div[@class = 'four columns alpha'] to be present
+(tried for 5 seconds with 100 milliseconds interval)
+Build info: version: '4.41.0', revision: '9fc754f'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.2', java.version: '17.0.8'
+Driver info: driver.version: unknown
+stepdefinitions.AddProductsToCarStepDefinitions.he_add_products_to_the_shopping_car(AddProductsToCarStepDefinitions.java:29)
+✽.he add products to the shopping car(classpath:features/add_products_to_shopping_car.feature:7)
+</system-err></testcase></testsuite>
