@@ -5,17 +5,33 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="98b5bf19-5b89-4dbd-ad41-41307ae8dee2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/test/java/questions/VerifyProductsInCart.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/util/CaptureProducts.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/util/Refresh.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/stepdefinitions/AddProductsToCarStepDefinitions.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefinitions/AddProductsToCarStepDefinitions.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/tasks/AddProduct.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tasks/AddProduct.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/tasks/Authenticate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tasks/Authenticate.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/tasks/MakeCheckout.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tasks/MakeCheckout.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/0a443a42fdac8cc95063fd0bddec9527ad8034c52cdd4197fa913400760c37ad.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/0a443a42fdac8cc95063fd0bddec9527ad8034c52cdd4197fa913400760c37ad.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/0ed2f3ebd6f57b49fab7925fb7eb2cf8ab57082708d29db9184aa445b9f1344b.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/1421b2292aea7c9e7719b216b24ed18f663d8b8666a05b9253e85adb1381cb0a.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/22979275ccc9181d67e0f3e497b7f2ecd54d79347b09ec08505e698df60972a7.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/47446fa4ccd7339d79083e8c9bd4f742d0efce9053bae53b6de10fad41323824.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/576946480b52ad056d6f5bddf874399c83582ecf90963cc074a14c70580e7d9f.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/576946480b52ad056d6f5bddf874399c83582ecf90963cc074a14c70580e7d9f.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/7aff6a3197cdc65fb6c6487c73ec09b6fbbdfa5e6419f120ebc1521718f2dcfa.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/83641373818e2b38ca2028465c185827379e570cd0f7b339dbc7b0817911bce8.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/846aa0dd8d62a7a70014d40c54eed74ccaa588d6f73c6aaf82f194dc3703a8c7.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/target/site/serenity/8594706b5ef061ef8d703b71426e0d345c1987ec94a2f0a2cef3b17ce34a8d3d.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/8594706b5ef061ef8d703b71426e0d345c1987ec94a2f0a2cef3b17ce34a8d3d.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/92528ffc1d4e1043433dc0fee26b88c1f38d1678a2f3b246a021d823a6d0ecaf.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-8594706b5ef061ef8d703b71426e0d345c1987ec94a2f0a2cef3b17ce34a8d3d.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-8594706b5ef061ef8d703b71426e0d345c1987ec94a2f0a2cef3b17ce34a8d3d.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/a07af5918058d1f956b4a5dbc5f65678c9352af2eae5884e6f5e97e0327c5855.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/a5602379975a6600253eef7dd45815c970573ae1109bbc458df88bb3df06f3a1.png" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/target/site/serenity/browser-chrome.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/browser-chrome.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/build-info.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/build-info.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/c9cedb3296542bb05c276cf547d1a4d1f90cdda8a5da73fd350f5a6fd8eb0cf2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/capabilities.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/capabilities.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/cc3832e9b761818b3c9ad928fc382a65f825d003e3bcb2a231b07e6cd5826754.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/d99cb9db617199973c6f1b0202375288de6661f869482b99978eaf2bcfa2a892.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/f9e625f3fdca788221357f0db0ea1c1afd8cbcc511fbcdaa4e509b555196800c.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/serenity-summary.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/serenity-summary.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/summary.txt" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/summary.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -49,6 +65,9 @@
       </list>
     </option>
   </component>
+  <component name="Git.Merge.Settings">
+    <option name="BRANCH" value="add_products" />
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
@@ -64,17 +83,17 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;add__products&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.settingsdialog.project.gradle&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "main",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "reference.settingsdialog.project.gradle"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
       <recent name="questions" />
@@ -82,7 +101,7 @@
       <recent name="tasks" />
     </key>
   </component>
-  <component name="RunManager" selected="Gradle.CucumberTestSuite">
+  <component name="RunManager" selected="Gradle.screenplay_saucedemo_shopify [build]">
     <configuration name="Feature: add_products_to_shopping_car (1)" type="CucumberJavaRunConfigurationType" factoryName="Cucumber java" temporary="true" nameIsGenerated="true">
       <option name="CUCUMBER_CORE_VERSION" value="5" />
       <option name="FILE_PATH" value="$PROJECT_DIR$/src/test/resources/features/add_products_to_shopping_car.feature" />
@@ -191,10 +210,10 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Gradle.screenplay_saucedemo_shopify [build]" />
+        <item itemvalue="Gradle.screenplay_saucedemo_shopify [clean]" />
         <item itemvalue="Gradle.CucumberTestSuite" />
         <item itemvalue="Cucumber Java.Feature: add_products_to_shopping_car (1)" />
-        <item itemvalue="Gradle.screenplay_saucedemo_shopify [clean]" />
-        <item itemvalue="Gradle.screenplay_saucedemo_shopify [build]" />
         <item itemvalue="Cucumber Java.Feature: add_products_to_shopping_car" />
       </list>
     </recent_temporary>
