@@ -4,20 +4,26 @@ import net.serenitybdd.screenplay.Performable;
 import net.serenitybdd.screenplay.Task;
 import net.serenitybdd.screenplay.actions.Click;
 import net.serenitybdd.screenplay.actions.Enter;
-import net.serenitybdd.screenplay.waits.WaitUntil;
-import userinterfaces.LoginPage;
+import net.serenitybdd.screenplay.actions.SelectFromOptions;
+import userinterfaces.CatalogPage;
 import userinterfaces.SaucedemoPage;
+import userinterfaces.ShopinCarPage;
 
-import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.isVisible;
 
 public class MakeCheckout {
     public static Performable fillDeliveryForm(String pais, String firstName, String lastName, String company, String address, String city, String province) {
         return Task.where("{0} fill delivery form with pais, last_name, company, address, city and province ",
-                Click.on(SaucedemoPage.BTN_LOGIN),
-                Enter.theValue(email).into(LoginPage.TXT_EMAIL),
-                Enter.theValue(password).into(LoginPage.TXT_PASSWORD),
-                Click.on(LoginPage.BTN_SIGN_IN),
-                WaitUntil.the(SaucedemoPage.BTN_HOME, isVisible()).forNoMoreThan(10).seconds());
+                Click.on(CatalogPage.BTN_MY_CART),
+                Click.on(ShopinCarPage.CHECK_OUT_BTN),
+                Click.on(ShopinCarPage.CHECKOUT_MY_CART_BTN),
+                Enter.theValue(firstName).into(ShopinCarPage.FIRST_NAME_INPUT),
+                Enter.theValue(lastName).into(ShopinCarPage.LAST_NAME_INPUT),
+                Enter.theValue(company).into(ShopinCarPage.COMPANY),
+                Enter.theValue(address).into(ShopinCarPage.ADDRESS),
+                SelectFromOptions.byVisibleText(pais).from(ShopinCarPage.COUNTRY_SELECT),
+                Enter.theValue(city).into(ShopinCarPage.CITY),
+                SelectFromOptions.byVisibleText(province).from(ShopinCarPage.PROVINCIA));
+
 
     }
 }

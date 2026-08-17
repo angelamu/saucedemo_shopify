@@ -9,6 +9,7 @@ import net.serenitybdd.screenplay.waits.WaitUntil;
 import userinterfaces.LoginPage;
 import userinterfaces.SaucedemoPage;
 
+import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.isCurrentlyVisible;
 import static net.serenitybdd.screenplay.matchers.WebElementStateMatchers.isVisible;
 
 public class Authenticate {
@@ -25,7 +26,8 @@ public class Authenticate {
                 Enter.theValue(email).into(LoginPage.TXT_EMAIL),
                 Enter.theValue(password).into(LoginPage.TXT_PASSWORD),
                 Click.on(LoginPage.BTN_SIGN_IN),
-                WaitUntil.the(SaucedemoPage.BTN_HOME, isVisible()).forNoMoreThan(10).seconds());
+                WaitUntil.the(SaucedemoPage.BTN_HOME, isCurrentlyVisible()).forNoMoreThan(20).seconds());
+
     }
 
 }

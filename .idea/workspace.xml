@@ -5,31 +5,17 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="98b5bf19-5b89-4dbd-ad41-41307ae8dee2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/serenity.properties" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/stepdefinitions/ParameterDefinitions.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/tasks/MakeCheckout.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/java/tasks/NavigateTo.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/resources/junit-platform.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/questions/VerifyProductsInCart.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/util/CaptureProducts.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/util/Refresh.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/settings.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/questions/CartCount.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/questions/CartCount.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/tasks/AddProduct.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tasks/AddProduct.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/tasks/Authenticate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tasks/Authenticate.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/userinterfaces/CatalogPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/userinterfaces/CatalogPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/userinterfaces/LoginPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/userinterfaces/LoginPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/userinterfaces/SaucedemoPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/userinterfaces/SaucedemoPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/CucumberTestSuite.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/CucumberTestSuite.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/stepdefinitions/AddProductsToCarStepDefinitions.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/stepdefinitions/AddProductsToCarStepDefinitions.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/serenity.conf" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/serenity.conf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/tasks/AddProduct.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tasks/AddProduct.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/tasks/Authenticate.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tasks/Authenticate.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/tasks/MakeCheckout.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/tasks/MakeCheckout.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/8594706b5ef061ef8d703b71426e0d345c1987ec94a2f0a2cef3b17ce34a8d3d.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/8594706b5ef061ef8d703b71426e0d345c1987ec94a2f0a2cef3b17ce34a8d3d.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-8594706b5ef061ef8d703b71426e0d345c1987ec94a2f0a2cef3b17ce34a8d3d.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/SERENITY-JUNIT-8594706b5ef061ef8d703b71426e0d345c1987ec94a2f0a2cef3b17ce34a8d3d.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/site/serenity/browser-chrome.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/browser-chrome.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/build-info.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/build-info.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/capabilities.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/capabilities.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/pom.properties" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/pom.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/site/serenity/summary.txt" beforeDir="false" afterPath="$PROJECT_DIR$/target/site/serenity/summary.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -91,6 +77,8 @@
 }</component>
   <component name="RecentsManager">
     <key name="CreateClassDialog.RecentsKey">
+      <recent name="questions" />
+      <recent name="util" />
       <recent name="tasks" />
     </key>
   </component>
@@ -238,12 +226,12 @@
       <breakpoints>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/test/java/stepdefinitions/AddProductsToCarStepDefinitions.java</url>
-          <line>35</line>
+          <line>42</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/test/java/tasks/Authenticate.java</url>
-          <line>26</line>
+          <line>27</line>
           <option name="timeStamp" value="2" />
         </line-breakpoint>
       </breakpoints>
